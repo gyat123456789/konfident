@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weryfikacja</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        text-align: center;
+        padding-top: 100px;
+    }
+    h1 {
+        color: #28a745;
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+    .circle {
+        width: 100px;
+        height: 100px;
+        background-color: #28a745;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        animation: pop 0.5s ease-out forwards;
+    }
+    .checkmark {
+        width: 50px;
+        height: 25px;
+        border-left: 5px solid white;
+        border-bottom: 5px solid white;
+        transform: rotate(-45deg);
+        animation: draw 0.5s ease-out forwards;
+    }
+    @keyframes pop {
+        0% { transform: scale(0); }
+        80% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+    @keyframes draw {
+        from { width: 0; height: 0; }
+        to { width: 50px; height: 25px; }
+    }
+</style>
+</head>
+<body>
+    <h1>Zweryfikowano autentyczność poprawnie</h1>
+    <div class="circle">
+        <div class="checkmark"></div>
+    </div>
+</body>
+</html>
